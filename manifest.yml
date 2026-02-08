@@ -1,0 +1,24 @@
+lzc-sdk-version: "0.1"
+name: PicoShare
+package: xyz.mxue.picoshare
+version: 0.0.1
+description: PicoShare 是一项简约的服务，可让您轻松共享文件。
+homepage: https://github.com/mtlynch/picoshare
+author: mtlynch
+application:
+  subdomain: picoshare
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://picoshare.xyz.mxue.picoshare.lzcapp:4001/
+services:
+  picoshare:
+    image: registry.lazycat.cloud/mxuexxmy/mtlynch/picoshare:16c4fce84bc92d3e
+    environment:
+      - PORT=4001
+      - PS_SHARED_SECRET=somesecretpass
+    binds:
+      - /lzcapp/var/data:/data

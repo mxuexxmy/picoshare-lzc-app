@@ -1,0 +1,11 @@
+services:
+  picoshare:
+    image: mtlynch/picoshare
+    container_name: picoshare
+    environment:
+      - PORT=4001
+      - PS_SHARED_SECRET=somesecretpass
+    ports:
+      - "4001:4001/tcp"
+    volumes:
+      - ./data:/data

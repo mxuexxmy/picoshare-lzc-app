@@ -1,0 +1,30 @@
+{
+  "name": "PicoShare",
+  "package": "xyz.mxue.picoshare",
+  "description": "PicoShare 是一项简约的服务，可让您轻松共享文件。",
+  "homepage": "https://github.com/mtlynch/picoshare",
+  "author": "mtlynch",
+  "app_features": [],
+  "subdomain": "picoshare",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "picoshare_4001_4001": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_mtlynch_picoshare": {
+    "originalImage": "mtlynch/picoshare",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/mtlynch/picoshare:16c4fce84bc92d3e",
+    "timestamp": "2025-03-08T13:29:32.080Z"
+  },
+  "picoshare_volume_/data_action": "emptyDir",
+  "picoshare_volume_/data_location": "app_data"
+}
